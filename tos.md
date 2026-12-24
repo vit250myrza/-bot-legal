@@ -25,7 +25,7 @@ These Terms of Service may be updated from time to time. Continued use of the Bo
 
 6. Contact
 
-If you have questions or concerns about these terms, contact: [Your Contact Info / Discord Handle / Email].
+If you have questions or concerns about these terms, contact: vit.myrza@gmail.com.
 
 Privacy Policy — EMCVoteparty
 
